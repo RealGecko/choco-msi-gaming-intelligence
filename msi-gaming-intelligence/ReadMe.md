@@ -1,0 +1,1 @@
+﻿Utility for configuring MSI gaming monitors directly from Windows.

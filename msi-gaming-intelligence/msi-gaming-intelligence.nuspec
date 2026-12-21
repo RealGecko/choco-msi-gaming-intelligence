@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>msi-gaming-intelligence</id>
+    <version>0.1.4.11</version>
+    <packageSourceUrl>https://github.com/RealGecko/choco-msi-gaming-intelligence</packageSourceUrl>
+    <owners>Gecko</owners>
+    <title>MSI Gaming Intelligence</title>
+    <authors>MSI</authors>
+    <projectUrl>https://www.msi.com/support/download</projectUrl>
+    <licenseUrl>https://www.msi.com/page/website-terms-of-use</licenseUrl>
+    <tags>msi gaming-intelligence monitor utility</tags>
+    <summary>MSI Gaming Intelligence monitor utility.</summary>
+    <description>Utility for configuring MSI gaming monitors directly from Windows.</description>
+    <releaseNotes>• Fixed the “Mouse moving speed” will not be stored when the system restart.
+• Increase “Theme Settings” features that can select “MEG”, “MPG”, “MAG” and “GI” UI.
+• Optimized multi-language description.</releaseNotes>
+    <iconUrl>https://cdn.statically.io/gh/RealGecko/choco-msi-gaming-intelligence@main/msi-gaming-intelligence/icon.png</iconUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
